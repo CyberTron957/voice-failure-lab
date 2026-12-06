@@ -1,0 +1,21 @@
+{
+ "description": "auto-fix: config changes implied by failed checks",
+ "changes": {
+  "max_latency_ms": 3000,
+  "tool_hang": false,
+  "tool_timeout_ms": 4000,
+  "fallback_reply": "Sorry, taking longer than expected.",
+  "tool_loop": false,
+  "max_tool_calls_per_turn": 3,
+  "context_loss": false,
+  "persist_slots": [
+   "caller",
+   "order"
+  ],
+  "hallucinate": false,
+  "ground_pricing_in": "pricing.json",
+  "ignore_barge_in": false,
+  "barge_in": "stop_tts_immediately",
+  "language_switch": true
+ }
+}
