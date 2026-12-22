@@ -1,0 +1,9 @@
+[project]
+name = "voice-failure-lab"
+version = "0.2.0"
+description = "Scenarios, silent-failure injection and plain-language checks for voice agents"
+requires-python = ">=3.10"
+[project.optional-dependencies]
+llm = ["google-genai"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
